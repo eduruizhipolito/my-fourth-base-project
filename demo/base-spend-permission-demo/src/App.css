@@ -1,0 +1,209 @@
+/* App Container - Purple gradient background */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Main Card */
+.app-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Header with Icon and Title */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.app-icon {
+  font-size: 48px;
+}
+
+.app-title {
+  color: #000000;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Subtitle */
+.app-subtitle {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+/* Info Boxes */
+.app-info-box {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.app-label {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.app-value {
+  color: #5b7ee5;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Courier New', monospace;
+}
+
+/* Input Group */
+.app-input-group {
+  margin-bottom: 20px;
+}
+
+.app-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
+
+.app-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.app-input:disabled {
+  background: #f9fafb;
+  cursor: not-allowed;
+}
+
+/* Button */
+.app-button {
+  width: 100%;
+  padding: 14px 24px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.app-button:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.app-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Success Badge */
+.app-success-badge {
+  background: #d1d5db;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 16px 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Success Box */
+.app-success {
+  background: #d1fae5;
+  border: 2px solid #6ee7b7;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 16px;
+}
+
+.app-success-title {
+  color: #065f46;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Permission Details */
+.app-permission-details {
+  background: #1f2937;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.app-detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.app-detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.app-detail-label {
+  color: #9ca3af;
+  font-weight: 600;
+}
+
+.app-detail-value {
+  color: #d1d5db;
+  font-family: 'Courier New', monospace;
+  word-break: break-all;
+}
+
+/* Instructions */
+.app-instructions {
+  margin-top: 20px;
+}
+
+.app-instructions-title {
+  color: #065f46;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.app-instructions-list {
+  text-align: left;
+  color: #047857;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.app-instructions-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.app-instructions-list code {
+  background: #047857;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+}
